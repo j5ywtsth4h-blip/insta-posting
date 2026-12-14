@@ -1,5 +1,8 @@
 # Feste Regeln (von Lara festgelegt)
 
+> **STOPP seit 14.12.2026 (Lara im FokusOffice-Chat): Keine Posts, nichts planen, nichts wieder einschalten, bis Lara selbst etwas anderes sagt.** Workflows instagram.yml und werbung.yml deaktiviert, alle Social-Media-Aufgaben ausgeschaltet.
+
+
 ## Werbung (Meta: Facebook und Instagram)
 - **Werbung nur für FokusOffice.** Die Büroassistenz darf nur als Funktion im Programm vorkommen
   (z. B. „Aufgaben und E-Mails per Klick an die Assistenz abgeben“).
